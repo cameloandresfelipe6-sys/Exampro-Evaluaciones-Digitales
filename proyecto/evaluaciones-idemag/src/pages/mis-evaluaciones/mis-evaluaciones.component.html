@@ -1,0 +1,93 @@
+<!-- Contenedor principal: 3 columnas -->
+<div class="evaluaciones-container">
+
+  <!-- Columna 1 -->
+  <div class="col col-left">
+    <div class="col-title">&nbsp;</div>
+
+    <div 
+      class="fila"
+      *ngFor="let item of columna1"
+      (click)="openEvaluacion(item)"
+    >
+      <img [src]="item.icon" class="icon" alt="{{item.nombre}}" />
+
+      <div class="card">
+        <div class="card-text">{{ item.nombre }}</div>
+        <button class="go-btn" aria-label="Abrir evaluación">➜</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Columna 2 -->
+  <div class="col col-mid">
+    <div class="col-title">&nbsp;</div>
+
+    <div 
+      class="fila"
+      *ngFor="let item of columna2"
+      (click)="openEvaluacion(item)"
+    >
+      <img [src]="item.icon" class="icon" alt="{{item.nombre}}" />
+
+      <div class="card">
+        <div class="card-text">{{ item.nombre }}</div>
+        <button class="go-btn" aria-label="Abrir evaluación">➜</button>
+      </div>
+    </div>
+  </div>
+<!-- Panel derecho (SOLO ESTA PARTE) -->
+<div class="panel-derecho">
+
+  <!-- Tarjeta de materia grande -->
+  <div class="materia-card"
+       (click)="openEvaluacionPorNombre('Química')">
+    <img src="/icons/quimica.png" class="icon-big" />
+    <span class="materia-nombre">Química</span>
+    <span class="flecha">➜</span>
+  </div>
+
+  <!-- Selector -->
+  <div class="selector-box">
+    <label class="label-small">Materia</label>
+    <select [(ngModel)]="materiaSeleccionada">
+      <option>Quimica</option>
+      <option>Fisica</option>
+      <option>Matematicas</option>
+      <option>Ingles</option>
+      <option>Español</option>
+      <option>Sociales</option>
+      <option>Lectoescritura</option>
+      <option>Politicas</option>
+      <option>Geometria</option>
+      <option>Informatica</option>
+      <option>Filosofia</option>
+      <option>Lectura Critica</option>
+    </select>
+  </div>
+
+  <!-- Preguntas -->
+  <div class="preguntas-list">
+    <div class="preg" *ngFor="let p of preguntas">
+
+      <div class="preg-text">
+        <strong>{{ p.id }}.</strong> {{ p.texto }}
+      </div>
+
+      <!-- Archivo -->
+      <div *ngIf="p.file" class="file-card">
+        {{ p.file }} ➜
+      </div>
+
+      <!-- ✅ OPCIONES (solo si existen) -->
+      <div class="op-list" *ngIf="p.opciones">
+        <div class="op-item" *ngFor="let o of p.opciones">
+          <span class="dot" [ngClass]="o.color"></span>
+          <strong>{{ o.key }}.</strong> {{ o.text }}
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>

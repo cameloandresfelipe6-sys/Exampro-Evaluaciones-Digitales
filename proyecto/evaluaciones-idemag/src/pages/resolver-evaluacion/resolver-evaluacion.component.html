@@ -1,0 +1,69 @@
+<div class="resolver-container">
+
+  <!-- COLUMNA IZQUIERDA -->
+  <div class="col-izq">
+
+    <!-- Selector de materia -->
+    <div class="materia-box">
+      <img src="/icons/quimica.png" class="icon-materia">
+      <select>
+        <option>{{ materia }}</option>
+      </select>
+    </div>
+
+    <!-- Pregunta 1 -->
+    <div class="pregunta">
+      <div class="preg-text">1. Hacer la estructura del butano.</div>
+      <div class="file-card">JPG ➜</div>
+    </div>
+
+    <!-- Pregunta 2 -->
+    <div class="pregunta">
+      <div class="preg-text">2. Cuál es la estructura del diamante.</div>
+
+      <div class="opciones">
+        <div class="op a">A. Por capas</div>
+        <div class="op b">B. Por estructuras de 8 carbonos.</div>
+        <div class="op c">C. Por estructura de fluor.</div>
+        <div class="op d">D. Por ionización de la plata.</div>
+      </div>
+    </div>
+
+    <!-- Pregunta 3 -->
+    <div class="pregunta">
+      <div class="preg-text">3. Hacer la estructura del butano.</div>
+      <div class="file-card">JPG ➜</div>
+    </div>
+
+  </div>
+
+  <!-- COLUMNA DERECHA -->
+  <div class="col-der">
+
+    <div class="alerta-box">
+      <img src="/icons/warning.png" class="alert-icon">
+      <p>
+        Indicaciones:<br>
+        Cualquier intento de plagio, será detectado por el sistema,
+        lo que anulará el examen.
+      </p>
+    </div>
+
+    <div class="tiempo-box">
+      <span class="tiempo-label">Tiempo:</span>
+      <span class="tiempo">{{ formatoTiempo(tiempoRestante) }}</span>
+    </div>
+
+    <div class="image-lab">
+      <img src="/icons/lab.png">
+    </div>
+
+    <div class="escudo">
+      <img src="/icons/escudo.png">
+    </div>
+
+    <button class="btn-entregar" (click)="entregar()">Entregar</button>
+
+  </div>
+
+</div>

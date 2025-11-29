@@ -1,0 +1,42 @@
+<header class="topbar">
+  <div class="left-section">
+    <img src="/logo1.png" class="logo" alt="Logo" />
+
+    <div class="nav-buttons">
+      <button 
+        class="nav-btn" 
+        [class.active]="active === 'dashboard'"
+        (click)="navigateTo('dashboard')">
+        Dashboard
+      </button>
+
+      <button 
+        class="nav-btn" 
+        [class.active]="active === 'crear-evaluacion'"
+        (click)="navigateTo('crear-evaluacion')">
+        Crear 
+      </button>
+
+      
+      <button 
+        class="nav-btn"
+        [class.active]="active === 'mis-evaluaciones'"
+        (click)="navigateTo('mis-evaluaciones')">
+        Mis evaluaciones
+      </button>
+
+      <button 
+        class="nav-btn"
+        [class.active]="active === 'reportes'"
+        (click)="navigateTo('reportes')">
+        Reportes
+      </button>
+    </div>
+  </div>
+
+  <div class="right-section">
+    <img src="/usuario.png" class="icon" (click)="irPerfil()" />
+    <img src="/config.png" class="icon"  (click)="irConfiguracion()"/>
+  </div>
+</header>
+

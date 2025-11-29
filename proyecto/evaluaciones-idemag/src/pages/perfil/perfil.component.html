@@ -1,0 +1,46 @@
+<div class="perfil-container">
+
+  <div class="perfil-card">
+
+    <!-- FOTO -->
+    <div class="foto-container">
+      <div class="foto">
+        <span>👤</span>
+      </div>
+
+      <button class="btn-foto" (click)="cambiarFoto()">+</button>
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="formulario">
+
+      <div class="campo">
+        <label>Nombre:</label>
+        <input type="text" [(ngModel)]="usuario.nombre">
+      </div>
+
+      <div class="campo">
+        <label>Correo:</label>
+        <input type="email" [(ngModel)]="usuario.correo">
+      </div>
+
+      <div class="campo">
+        <label>Cambiar contraseña:</label>
+        <input type="password" [(ngModel)]="usuario.password">
+      </div>
+
+      <div class="campo">
+        <label>Evaluaciones realizadas:</label>
+        <input type="text" [value]="usuario.evaluaciones" disabled>
+      </div>
+
+      <div class="campo">
+        <label>Rol:</label>
+        <input type="text" [(ngModel)]="usuario.rol">
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

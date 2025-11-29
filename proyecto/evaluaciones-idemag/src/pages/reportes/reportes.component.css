@@ -1,0 +1,134 @@
+/* CONTENEDOR GENERAL (dos columnas + gráfica) */
+.reportes-container {
+  display: grid;
+  grid-template-columns: 420px 420px 1fr;
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* FILA DE CADA ASIGNATURA */
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+/* ÍCONOS ajustados a tamaño real del diseño */
+.icon {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+/* TARJETAS — TAMANO EXACTO Y COMPACTO */
+.card {
+  width: 220px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+
+  box-shadow: 0 0 3px rgba(0,0,0,0.12);
+}
+
+/* COLORES */
+.verde { background: #00ff00; }
+.amarillo { background: #ffe600; }
+.rojo { background: #ff0000; color: white; }
+
+/* COLUMNA DERECHA */
+.right-column {
+  text-align: center;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* GRÁFICA */
+canvas {
+  width: 90% !important;
+  max-width: 330px;
+  height: auto !important;
+  margin-top: 10px;
+}
+
+/* LEYENDA */
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.green-dot, .yellow-dot, .red-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.green-dot { background: #00ff00; }
+.yellow-dot { background: #ffe600; }
+.red-dot { background: #ff0000; }
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .reportes-container {
+    grid-template-columns: 350px 350px 1fr;
+  }
+
+  .card {
+    width: 200px;
+    height: 42px;
+  }
+
+  .icon {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+@media (max-width: 992px) {
+  .reportes-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .right-column {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .reportes-container {
+    grid-template-columns: 1fr;
+  }
+
+  .right-column {
+    grid-column: span 1;
+  }
+
+  .icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .card {
+    width: 220px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
+

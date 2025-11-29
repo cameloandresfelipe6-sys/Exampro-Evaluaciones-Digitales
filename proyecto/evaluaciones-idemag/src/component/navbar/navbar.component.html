@@ -1,0 +1,59 @@
+<header class="topbar">
+  <div class="container">
+    <div class="left">
+      <div class="logo">
+        <img src="/logo1.png" (click)="onNavigate('')" alt=" logo" class="logo"/>
+      </div>
+
+      <nav class="nav">
+        <!-- Como Funciona con submenu -->
+        <div class="nav-item dropdown" [class.open]="openMenu === 'como'">
+          <button class="nav-btn" (click)="toggleMenu('como')" aria-haspopup="true" [attr.aria-expanded]="openMenu === 'como'">
+            Como Funciona
+            <span class="caret">▾</span>
+          </button>
+
+          <div class="dropdown-panel" *ngIf="openMenu === 'como'">
+            <button class="dropdown-header">Tecnología <span class="arrow">→</span></button>
+            <ul class="dropdown-list">
+              <li><a (click)="onNavigate('quienes')">¿Quienes Somos?</a></li>
+              <li><a (click)="onNavigate('productos')">Productos</a></li>
+              <li><a (click)="onNavigate('herramientas')">Herramientas</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Plans (simple link/dropdown placeholder) -->
+        <div class="nav-item">
+          <button class="nav-btn" (click)="onNavigate('planes')">Planes</button>
+        </div>
+
+        <!-- Español dropdown -->
+        <div class="nav-item dropdown" [class.open]="openMenu === 'idioma'">
+          <button class="nav-btn" (click)="toggleMenu('idioma')" aria-haspopup="true" [attr.aria-expanded]="openMenu === 'idioma'">
+            Español
+            <span class="caret">▾</span>
+          </button>
+
+          <div class="dropdown-panel" *ngIf="openMenu === 'idioma'">
+            <button class="dropdown-header">Español <span class="arrow">→</span></button>
+            <ul class="dropdown-list">
+              <li><a (click)="changeLang('es')">Español</a></li>
+              <li><a (click)="changeLang('en')">Inglés</a></li>
+              <li><a (click)="changeLang('pt')">Portugués</a></li>
+              <li><a (click)="changeLang('de')">Alemán</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="right">
+      
+      <button class="nav-btn" (click)="onNavigate('login')">Iniciar sesión</button>
+
+      <button class="btn signup" (click)="goRegistro()">Registrarse</button>
+      
+    </div>
+  </div>
+</header>

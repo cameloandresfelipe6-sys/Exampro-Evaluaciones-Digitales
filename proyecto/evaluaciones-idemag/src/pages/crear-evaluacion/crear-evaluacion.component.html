@@ -1,0 +1,48 @@
+<div class="container">
+
+  <!-- Primera fila con Nombre / Preguntas / Tiempo -->
+  <div class="top-row">
+    <div class="field-block">
+      <label>Nombre:</label>
+      <input type="text" value="Química">
+    </div>
+
+    <div class="field-block">
+      <label>Preguntas:</label>
+      <input type="number" value="3">
+    </div>
+
+    <div class="field-block">
+      <label>Tiempo:</label>
+      <input type="text" value="10:00">
+    </div>
+  </div>
+
+  <!-- Lista de preguntas -->
+  <div class="preguntas-wrapper">
+    <div class="pregunta-item" *ngFor="let p of preguntas">
+
+      <!-- Texto de pregunta en cuadro -->
+      <div class="pregunta-text">
+        {{ p.id }}. {{ p.texto }}
+      </div>
+
+      <!-- Si tiene opciones estilo Figma -->
+      <div *ngIf="p.opciones" class="opciones-box">
+        <div class="opcion" *ngFor="let op of p.opciones; let i = index">
+          <div class="color-box" [class.color-a]="i===0" [class.color-b]="i===1"
+               [class.color-c]="i===2" [class.color-d]="i===3"></div>
+          <span>{{ op }}</span>
+        </div>
+      </div>
+
+      <!-- Columna derecha con icono de cámara + JPG -->
+      <div class="right-col">
+        <img src="/camera.png" class="camera-icon">
+        <span class="arrow">→</span>
+        <img src="/jpg.png" class="jpg-icon">
+      </div>
+
+    </div>
+  </div>
+</div>

@@ -1,0 +1,81 @@
+<div class="registro-page">
+
+  <!-- fondo con flechas (imagen subida) -->
+  <div class="fondo-flechas" aria-hidden="true"></div>
+
+  <div class="registro-card">
+
+    <!-- izquierda: formulario -->
+    <div class="form-area">
+      <h1 class="title">Crea tu nueva cuenta</h1>
+
+      <div class="row">
+        <div class="field">
+          <label>Nombre completo</label>
+          <input type="text" placeholder="Nombre y apellidos" />
+        </div>
+
+        <div class="field">
+          <label>Idioma</label>
+          <select>
+            <option>Español</option>
+            <option>Ingles</option>
+            <option>Portugués</option>
+            <option>Alemán</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field full">
+          <label>Selecciona tu perfil</label>
+          <select>
+            <option>Estudiante</option>
+            <option>Docente</option>
+            <option>Coordinador</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Correo</label>
+          <input type="email" placeholder="correo@ejemplo.com" />
+        </div>
+
+        <div class="field">
+          <label>Contraseña</label>
+          <div class="password-wrap">
+            <input [type]="showPassword ? 'text' : 'password'" placeholder="Ingrese contraseña" />
+            <button type="button" class="eye" (click)="togglePassword()" aria-label="Mostrar contraseña">
+              
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        Al registrarse en este sitio usted confirma que acepta nuestra
+        <a class="link">Política de Privacidad, términos y condiciones</a>
+      </p>
+
+      <button class="btn-complete" (click)="completarRegistro()">Completar Registro</button>
+
+      <p class="have-account">
+        ¿Ya tienes una cuenta?
+        <a (click)="goLogin()" class="link">Ingresar</a>
+      </p>
+    </div>
+
+    <!-- derecha: óvalo con logo y texto -->
+    <div class="side-area">
+      <div class="oval">
+        <img src="/logo1.png" alt="logo" class="logo" />
+        <p class="side-text">
+          Creador de exámenes, pruebas, evaluaciones y cuestionarios en línea
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>

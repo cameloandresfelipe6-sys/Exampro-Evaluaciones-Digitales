@@ -1,0 +1,79 @@
+.perfil-container {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  background: #fff;
+}
+
+.perfil-card {
+  width: 75%;
+  max-width: 950px;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  padding: 40px 60px;
+  display: flex;
+  gap: 60px;
+}
+
+/* FOTO */
+.foto-container {
+  position: relative;
+}
+
+.foto {
+  width: 180px;
+  height: 180px;
+  background: #bfbfbf;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 90px;
+  color: white;
+}
+
+.btn-foto {
+  position: absolute;
+  right: 5px;
+  bottom: 10px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  font-size: 26px;
+  background: #a0a0a0;
+  color: white;
+  cursor: pointer;
+}
+
+/* FORMULARIO */
+.formulario {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.campo label {
+  width: 220px;
+  font-weight: 500;
+  font-size: 17px;
+}
+
+.campo input {
+  flex: 1;
+  height: 36px;
+  border-radius: 20px;
+  border: 1px solid #bdbdbd;
+  padding: 0 15px;
+  outline: none;
+}

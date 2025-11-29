@@ -1,0 +1,52 @@
+<div class="fondo-flechas"></div>
+
+<div class="verify-page">
+  <div class="verify-card">
+
+    <!-- LEFT -->
+    <div class="left-side">
+      <h1 class="title">Ingresa el código</h1>
+
+      <p class="subtitle">
+        Te enviamos un código de verificación a tu correo electrónico.
+        Escríbelo aquí para continuar con el proceso.
+      </p>
+
+      <!-- INPUT DEL CÓDIGO -->
+      <label class="label">Código de verificación</label>
+      <input
+        type="text"
+        maxlength="6"
+        class="simple-input"
+        placeholder="Ingresa el código"
+      />
+
+      <!-- BOTÓN CONTINUAR -->
+      <button class="btn" (click)="goToReset()">Continuar</button>
+
+      <!-- REENVIAR -->
+      <div class="resend-row">
+        ¿No recibiste el código?
+        <span class="resend-link" (click)="resend()">Reenviar código</span>
+      </div>
+
+      <!-- VOLVER -->
+      <div class="back-row">
+        <span class="back-link" (click)="goForgot()">Volver</span>
+      </div>
+    </div>
+
+    <!-- RIGHT (ÓVALO) -->
+    <div class="right-side">
+      <div class="oval">
+        <img src="/logo1.png" class="logo" />
+        <p class="oval-text">
+          Creador de exámenes, pruebas, evaluaciones y cuestionarios en línea
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+

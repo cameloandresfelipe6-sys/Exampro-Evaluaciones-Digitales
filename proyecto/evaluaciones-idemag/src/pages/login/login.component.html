@@ -1,0 +1,46 @@
+<div class="login-page">
+
+  <!-- fondo con flechas (misma imagen que usaste para registro) -->
+  <div class="fondo-flechas" aria-hidden="true"></div>
+
+  <div class="login-card">
+
+    <div class="left-side">
+      <h1 class="title">Ingresa a tu cuenta</h1>
+
+      <label class="label">Correo</label>
+      <input type="email" class="input" placeholder="correo@gmail.com" />
+
+      <label class="label">Contraseña</label>
+      <div class="password-wrap">
+        <input [type]="showPassword ? 'text' : 'password'" class="input" placeholder="Ingresa tu contraseña" />
+        <button type="button" class="eye" (click)="togglePassword()" aria-label="Mostrar contraseña">
+          
+        </button>
+      </div>
+
+      <div class="forgot-row">
+  <a class="forgot-link" routerLink="/forgot-password">¿Perdiste tu contraseña?</a>
+</div>
+
+      
+
+      <button class="btn-login" (click)="goDashboard()">Entrar</button>
+
+      <p class="no-account">
+        ¿No tienes una cuenta?
+        <a (click)="goRegister()" class="link">Regístrate</a>
+      </p>
+    </div>
+
+    <div class="right-side">
+      <div class="oval">
+        <img src="/logo1.png" alt="logo" class="logo" />
+        <p class="oval-text">
+          Creador de exámenes, pruebas, evaluaciones y cuestionarios en línea
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>

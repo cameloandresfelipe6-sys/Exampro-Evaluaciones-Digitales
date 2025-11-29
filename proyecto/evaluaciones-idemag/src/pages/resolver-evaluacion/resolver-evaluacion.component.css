@@ -1,0 +1,103 @@
+.resolver-container {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  padding: 30px;
+  gap: 40px;
+}
+
+.col-izq {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.materia-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-materia {
+  width: 50px;
+}
+
+.materia-box select {
+  padding: 10px 15px;
+  border: 1px solid #999;
+  width: 200px;
+}
+
+.pregunta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #aaa;
+  padding: 15px;
+}
+
+.file-card {
+  background: #3b82f6;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.opciones {
+  margin-top: 15px;
+}
+
+.op {
+  padding: 10px;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.op.a { background: #999; }
+.op.b { background: #c0392b; }
+.op.c { background: #2980b9; }
+.op.d { background: #666; }
+
+.col-der {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.alerta-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-align: left;
+}
+
+.alert-icon {
+  width: 90px;
+}
+
+.tiempo-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 26px;
+}
+
+.image-lab img {
+  width: 160px;
+}
+
+.escudo img {
+  width: 170px;
+}
+
+.btn-entregar {
+  margin-top: 30px;
+  padding: 12px 40px;
+  background: #22c55e;
+  color: white;
+  border: none;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
